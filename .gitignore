@@ -1,0 +1,10 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*_key.json
+*_key-*.json
+credentials/**/*.json
+
+# Local logs
+*.log
